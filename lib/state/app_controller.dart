@@ -4,10 +4,10 @@ import 'package:flutter/widgets.dart';
 /// Hidden lock-screen shortcuts, opened by holding a digit on the keypad.
 enum HoldAction { settings, newVault, recovery }
 
-/// What the duress PIN would show. Display only in this prototype.
+/// What the duress PIN would show. Display only in v1.0.0.
 enum DuressMode { decoy, wrongPin }
 
-/// Prototype app state. Front end only: everything lives in memory and nothing
+/// App state (v1.0.0). Front end only: everything lives in memory and nothing
 /// is stored, encrypted or checked. The one working feature is hold-key
 /// navigation (which digit opens which screen, and for how long to hold it).
 class AppController extends ChangeNotifier {

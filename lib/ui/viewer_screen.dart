@@ -5,7 +5,7 @@ import 'theme.dart';
 import 'widgets.dart';
 
 /// Full-screen viewer layout (pager, top bar, actions). Showing the actual
-/// photo or playing the video is not built yet in this prototype.
+/// photo or playing the video is not built yet in v1.0.0.
 class ViewerScreen extends StatefulWidget {
   final List<VaultItem> items;
   final int initial;

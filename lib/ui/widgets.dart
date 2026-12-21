@@ -160,7 +160,7 @@ Future<void> inform(BuildContext context, {required String title, required Strin
       ),
     );
 
-/// Shown for every feature that is not built yet in this prototype.
+/// Shown for every feature that is not built yet in v1.0.0.
 void comingSoon(BuildContext context, [String? feature]) =>
     hint(context, feature == null ? 'Coming soon' : '$feature: coming soon');
 

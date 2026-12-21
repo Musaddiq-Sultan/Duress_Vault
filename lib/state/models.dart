@@ -1,4 +1,4 @@
-/// Plain display models for the vault screens. In this prototype the lists
+/// Plain display models for the vault screens. In v1.0.0 the lists
 /// are always empty: adding files and saving notes are not built yet.
 enum FileKind { image, video, other }
 

@@ -10,7 +10,7 @@ import 'widgets.dart';
 
 enum _MediaFilter { all, photos, videos, favorites }
 
-/// The open vault: Media, Files and Notes tabs. Prototype: the lists are empty
+/// The open vault: Media, Files and Notes tabs. In v1.0.0 the lists are empty
 /// and adding content is "coming soon"; tabs, filters and screens all work.
 class VaultScreen extends StatefulWidget {
   const VaultScreen({super.key});

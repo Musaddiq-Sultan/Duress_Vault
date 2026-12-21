@@ -5,7 +5,7 @@ import 'keypad.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
-/// Lock screen. In this prototype the PIN is not checked; the working feature
+/// Lock screen. In v1.0.0 the PIN is not checked; the working feature
 /// is holding a digit to open a hidden screen (new vault, settings, recovery).
 class LockScreen extends StatefulWidget {
   const LockScreen({super.key});

@@ -1,5 +1,5 @@
-name: duress_vault_prototype
-description: "D-Vault prototype: front end only, with hold-key navigation."
+name: dvault
+description: "D-Vault v1.0.0: front end with hold-key (1, 2, 3) navigation."
 publish_to: 'none'
 version: 1.0.0+1
 

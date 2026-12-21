@@ -27,11 +27,11 @@ void main() {
     systemNavigationBarIconBrightness: Brightness.light,
   ));
   AppController.I.onLockRequested = () => navigatorKey.currentState?.pushNamedAndRemoveUntil(Routes.lock, (_) => false);
-  runApp(const DVaultPrototype());
+  runApp(const DVaultApp());
 }
 
-class DVaultPrototype extends StatelessWidget {
-  const DVaultPrototype({super.key});
+class DVaultApp extends StatelessWidget {
+  const DVaultApp({super.key});
 
   @override
   Widget build(BuildContext context) {

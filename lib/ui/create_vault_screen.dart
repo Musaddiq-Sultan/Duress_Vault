@@ -12,7 +12,7 @@ class CreateArgs {
 }
 
 /// Create a vault (name → PIN → recovery image step → vault), or the import
-/// screen. Prototype: nothing is created; it only moves between screens.
+/// screen. In v1.0.0 nothing is created; it only moves between screens.
 class CreateVaultScreen extends StatefulWidget {
   final CreateArgs args;
   const CreateVaultScreen({super.key, this.args = const CreateArgs()});

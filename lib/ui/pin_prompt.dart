@@ -4,7 +4,7 @@ import 'keypad.dart';
 import 'theme.dart';
 
 /// Full-screen PIN entry. With [confirmStep] the PIN must be typed twice.
-/// Nothing is checked or stored in this prototype.
+/// Nothing is checked or stored in v1.0.0.
 class PinPromptScreen extends StatefulWidget {
   final String title;
   final String subtitle;

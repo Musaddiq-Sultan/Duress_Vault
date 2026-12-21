@@ -5,7 +5,7 @@ import 'theme.dart';
 import 'widgets.dart';
 
 /// App settings, opened by holding the settings digit on the lock screen.
-/// Only "Secret shortcuts" works in this prototype; the rest is coming soon.
+/// Only "Secret shortcuts" works in v1.0.0; the rest is coming soon.
 class SettingsScreen extends StatelessWidget {
   const SettingsScreen({super.key});
 
@@ -68,7 +68,7 @@ class SettingsScreen extends StatelessWidget {
           const SettingsGroup(children: [
             ListTile(
               leading: IconBadge(Icons.verified_user_outlined),
-              title: Text('D-Vault 1.0.0 (prototype)'),
+              title: Text('D-Vault 1.0.0'),
               subtitle: Text('Front-end preview. Most features are coming soon.'),
             ),
           ]),
